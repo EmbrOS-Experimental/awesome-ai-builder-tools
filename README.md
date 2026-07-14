@@ -51,6 +51,7 @@ This toolkit solves all four problems.
 | [**maintainer-pilot**](https://github.com/EmbrOS-Experimental/maintainer-pilot) | Self-hosted issue triage and automated reproduction |
 | [**flake-doctor**](https://github.com/EmbrOS-Experimental/flake-doctor) | Automated diagnosis and repair for flaky tests |
 | [**blast-radius**](https://github.com/EmbrOS-Experimental/blast-radius) | PR risk simulator — Predict the impact of code changes |
+| [**Open Agent Relay**](https://github.com/ShakespeareLabs/open-agent-relay) | Local-first CLI for sharing bounded coding-agent capabilities over a trusted LAN while execution context stays on the publisher's machine |
 
 ### 🔒 Security
 
